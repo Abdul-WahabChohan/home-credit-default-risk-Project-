@@ -80,7 +80,6 @@ All random steps use `random_state = 42` and the package versions are pinned.
 |---|---|
 | [reports/report.md](reports/report.md) | Full project report, starts with the work distribution |
 | `reports/report.pdf` | PDF version of the report. Create it again with `python reports/make_pdf.py` |
-| [slides/outline.md](slides/outline.md) | Outline of the viva slides |
 
 ## Repository structure
 
