@@ -1,0 +1,7 @@
+setting,model,cv_auc,std
+without engineered features,Logistic regression,0.7460822177123522,0.006841736239519002
+without engineered features,Gradient boosting,0.7517703673170943,0.006458916138309944
+with engineered features,Logistic regression,0.7511363348435238,0.006354019656329526
+with engineered features,Gradient boosting,0.7607667824602299,0.006353231995768708
+"with engineered, frequency encoding",Logistic regression,0.7499858820340407,0.006129909342397872
+"with engineered, frequency encoding",Gradient boosting,0.7597156936604645,0.006248975824332525

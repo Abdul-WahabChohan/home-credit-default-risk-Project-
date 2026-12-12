@@ -1,0 +1,12 @@
+,value
+Rows,"307,511"
+Columns (with ID and TARGET),122
+Numeric features,104
+... of which are 0/1 flags,32
+Categorical (text) features,16
+Fully duplicated rows,0
+Duplicated rows when the ID is ignored,0
+SK_ID_CURR is unique,True
+IDs shared with application_test.csv,0
+Columns with missing values,67
+Default rate (TARGET = 1),8.07%

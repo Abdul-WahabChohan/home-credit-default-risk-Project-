@@ -1,0 +1,5 @@
+feature,encoding,AUC seen in training,AUC on new applicants
+"random code, 20,000 levels (simulated)",naive,0.8776916793221053,0.49874334305937784
+"random code, 20,000 levels (simulated)",cross-fitted,0.4976065128186054,0.49873162906365015
+ORGANIZATION_TYPE (real),naive,0.5741857932478125,0.5727935500644914
+ORGANIZATION_TYPE (real),cross-fitted,0.5669824833891005,0.5727941805728795

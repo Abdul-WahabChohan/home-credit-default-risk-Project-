@@ -1,0 +1,14 @@
+feature,level,rows,default_rate_%,treatment
+CODE_GENDER,XNA,2,0.0,most common value
+NAME_FAMILY_STATUS,Unknown,1,0.0,most common value
+NAME_INCOME_TYPE,Unemployed,16,31.25,merged into 'Rare'
+NAME_INCOME_TYPE,Student,9,0.0,merged into 'Rare'
+NAME_INCOME_TYPE,Businessman,9,0.0,merged into 'Rare'
+NAME_INCOME_TYPE,Maternity leave,3,0.0,merged into 'Rare'
+ORGANIZATION_TYPE,Industry: type 6,77,5.194805194805195,merged into 'Rare'
+ORGANIZATION_TYPE,Industry: type 10,75,6.666666666666667,merged into 'Rare'
+ORGANIZATION_TYPE,Religion,59,5.084745762711865,merged into 'Rare'
+ORGANIZATION_TYPE,Industry: type 13,46,15.217391304347828,merged into 'Rare'
+ORGANIZATION_TYPE,Trade: type 4,45,2.2222222222222223,merged into 'Rare'
+ORGANIZATION_TYPE,Trade: type 5,34,2.941176470588235,merged into 'Rare'
+ORGANIZATION_TYPE,Industry: type 8,17,11.76470588235294,merged into 'Rare'

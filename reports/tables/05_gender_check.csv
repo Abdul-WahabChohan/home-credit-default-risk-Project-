@@ -1,0 +1,3 @@
+model,AUC valid,"good clients flagged, F (%)","good clients flagged, M (%)"
+with gender,0.7650857483712177,7.857016457264201,15.132880972575629
+without gender,0.7644049312219336,9.78941780215891,15.323720667232118

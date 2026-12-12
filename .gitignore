@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project specific ---
+# Raw and processed data are never committed
+data/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# Fitted pipelines (large, reproducible by running notebook 04)
+models/

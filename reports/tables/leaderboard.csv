@@ -1,0 +1,9 @@
+﻿Model Name,ROC-AUC CV (mean ± std),ROC-AUC Test,PR-AUC Test,Precision@0.5,Recall@0.5,F1@0.5,Tuned threshold,Precision@tuned,Recall@tuned,F1@tuned,Log-Loss,Brier
+"Gradient Boosting [no weighting, min_samples_leaf=300, max_leaf_nodes=31, max_features=0.3, learning_rate=0.03, l2_regularization=10]",0.7642 ± 0.0062,0.7698,0.2524,0.561,0.0185,0.0359,0.1609,0.2584,0.41,0.317,0.243,0.0673
+"Gradient Boosting (balanced) [class_weight=balanced, min_samples_leaf=300, max_leaf_nodes=31, max_features=0.3, learning_rate=0.03, l2_regularization=10]",0.7634 ± 0.0066,0.7689,0.2512,0.1754,0.6837,0.2792,0.6691,0.2528,0.4305,0.3186,0.5557,0.1879
+"Random Forest [balanced_subsample, max_depth=20, max_features=0.2, min_samples_leaf=40, n_estimators=300]",0.7504 ± 0.0063,0.755,0.2346,0.2159,0.497,0.301,0.5592,0.2417,0.4031,0.3022,0.4474,0.141
+"Logistic Regression (L2, balanced) [L2, C=0.1, class_weight=balanced]",0.7514 ± 0.0066,0.7548,0.2324,0.1636,0.6915,0.2646,0.6624,0.2288,0.42,0.2962,0.5882,0.2013
+"Logistic Regression (vanilla) [no penalty, no weighting]",0.7511 ± 0.0063,0.7541,0.2328,0.4366,0.0083,0.0163,0.1488,0.2308,0.4146,0.2965,0.2476,0.0682
+"Logistic Regression (L2) [L2, C=0.1, no weighting]",0.7512 ± 0.0064,0.7541,0.2329,0.4462,0.0078,0.0153,0.1482,0.2302,0.4154,0.2963,0.2476,0.0682
+"Logistic Regression (L1) [L1, C=0.03, no weighting]",0.7507 ± 0.0063,0.7533,0.2327,0.4717,0.0067,0.0132,0.1524,0.2336,0.4015,0.2953,0.2478,0.0682
+"Decision Tree [balanced, max_depth=7, min_samples_leaf=500]",0.7258 ± 0.0061,0.7287,0.2055,0.1535,0.6571,0.2488,0.6615,0.2161,0.4197,0.2853,0.5998,0.207
